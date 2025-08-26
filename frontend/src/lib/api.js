@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:4000'; // adjust if your backend port differs
+const API_URL = 'https://job-tracker-backend.onrender.com/api'; // adjust if your backend port differs
 
 export const listApps = async (params = {}) => {
   const res = await axios.get(`${API_URL}/applications`, { params });
